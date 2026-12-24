@@ -490,7 +490,12 @@ footer p {
     }
 
     .subfooter p {
-        font-size: 14px;
-        margin: 7px;
+        font-size: 13px;
+        margin: 5px 10px;
+    }
+
+    .subsubfooter {
+        display: flex;
+        flex-direction: row;
     }
 }
